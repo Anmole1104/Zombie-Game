@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Zombie Shooter Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h2>🧟 Zombie Shooter Game</h2>
+
+  <div id="game-area">
+    <img id="hero" src="assests/hero.png" alt="Hero" />
+  </div>
+
+  <p>Score: <span id="score">0</span></p>
+
+  <div id="health-bar-container">
+    <div id="health-bar"></div>
+  </div>
+
+  <div id="bullet-bar-container">
+    <div id="bullet-bar"></div>
+  </div>
+
+  <button id="restart-btn" style="display: none;">Restart Game</button>
+
+  <audio id="shoot-sound" src="assests/shoot.mp3"></audio>
+  <audio id="reload-sound" src="assests/reload.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

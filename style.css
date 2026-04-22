@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  text-align: center;
+  background: #000;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+#game-area {
+  position: relative;
+  width: 800px;
+  height: 500px;
+  margin: 20px auto;
+  background-image: url("assests/bg.png");
+  background-size: cover;
+  overflow: hidden;
+  border: 3px solid white;
+}
+
+#hero {
+  position: absolute;
+  width: 50px;
+  transition: transform 0.1s;
+}
+
+.zombie {
+  position: absolute;
+  width: 50px;
+}
+
+.bullet {
+  position: absolute;
+  width: 10px;
+  height: 4px;
+  background: yellow;
+  border-radius: 2px;
+}
+
+.medicine {
+  position: absolute;
+  width: 30px;
+}
+
+#health-bar-container,
+#bullet-bar-container {
+  width: 300px;
+  height: 20px;
+  border: 2px solid white;
+  margin: 10px auto;
+  background-color: #222;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+#health-bar {
+  height: 100%;
+  width: 100%;
+  background-color: limegreen;
+  transition: width 0.3s, background-color 0.3s;
+}
+
+#bullet-bar {
+  height: 100%;
+  width: 100%;
+  background-color: gold;
+  transition: width 0.3s;
+}
+
+#restart-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #ff4444;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
